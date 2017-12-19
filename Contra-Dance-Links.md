@@ -2,3 +2,5 @@
 
 **Yoyo Zhou**: http://epicyclic.org/dance/compositions.html
 
+**Maia McCormick**: https://contra.maiamccormick.com/dances.html
+
